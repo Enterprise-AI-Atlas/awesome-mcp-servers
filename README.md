@@ -77,6 +77,8 @@ MCP servers for version control, infrastructure, observability, and container wo
 - **[Kubernetes MCP Server](https://github.com/containers/kubernetes-mcp-server)** `Community` — Native Kubernetes and OpenShift operations via the Kubernetes API.
 - **[Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server)** `Official` — Terraform Registry, HCP Terraform, and workspace management tools.
   - Install: `go install github.com/hashicorp/terraform-mcp-server/cmd/terraform-mcp-server@latest`
+- **[NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)** `Official` — Runs as a Node.js stdio server and forwards measurement requests to the hosted NeoMundi API using an API key.
+
 - **[Sentry MCP Server](https://github.com/getsentry/sentry-mcp)** `Official` — Debug issues and interact with Sentry from coding agents.
   - Install: `npx @sentry/mcp-server`
 
