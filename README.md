@@ -161,6 +161,8 @@ MCP servers for web scraping, browser automation, and search APIs.
 - **[Playwright MCP Server](https://github.com/microsoft/playwright-mcp)** `Official` — Cross-browser automation and testing tools from Microsoft.
 - **[SerpAPI MCP Server](https://github.com/serpapi/serpapi-mcp-server)** `Community` — Structured search results from Google and other engines via SerpAPI.
 - **[Xquik MCP Server](https://docs.xquik.com/mcp/overview)** `Official` - Remote MCP server for X data extraction, webhooks, and REST API access.
+- **[Leadsets MCP Server](https://github.com/leadsets/leadsets-mcp)** `Official` — Remote MCP server and REST API for B2B people and company search, enrichment, and work email verification.
+  - Connect: `https://mcp.leadsets.ai`
   - Connect: `https://xquik.com/mcp`
 
 ---
