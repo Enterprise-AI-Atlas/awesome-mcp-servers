@@ -141,6 +141,8 @@ MCP servers for payments, banking, trading, and market data.
 - **[Plaid MCP Server](https://plaid.com/docs/resources/mcp/)** `Official` — Dashboard diagnostics and a local AI coding toolkit for Plaid-connected finance data.
 - **[Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server)** `Official` — Natural-language stock, ETF, crypto, and options trading.
   - Install: `uvx alpaca-mcp-server`
+- **[QuantDinger MCP Server](https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server)** `Official` — Compare saved backtests and inspect the assumptions behind each result.
+  - Install: `uvx quantdinger-mcp` · [Configure the backend URL and scoped agent token](https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server)
 - **[Yahoo Finance MCP Server](https://github.com/AgentX-ai/yahoo-finance-server)** `Community` — Stock quotes, financials, news, options, and historical data.
 - **[CoinGecko MCP Server](https://docs.coingecko.com/docs/ai-agent-hub/mcp-server)** `Official` — Live crypto prices, market data, historical charts, and DeFi/NFT data.
   - Connect: `https://mcp.api.coingecko.com/mcp`
