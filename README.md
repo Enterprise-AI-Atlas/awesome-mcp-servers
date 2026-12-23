@@ -139,6 +139,7 @@ MCP servers for payments, banking, trading, and market data.
 - **[Stripe MCP Server](https://github.com/stripe/ai)** `Official` — Stripe API search, documentation retrieval, and payment operations.
   - Install: `npx -y @stripe/mcp --api-key=YOUR_STRIPE_SECRET_KEY`
 - **[Plaid MCP Server](https://plaid.com/docs/resources/mcp/)** `Official` — Dashboard diagnostics and a local AI coding toolkit for Plaid-connected finance data.
+- **[Mooncatcher Wire MCP](https://www.mooncatcherwire.com/agents/)** `Official` — Free hosted keyless MCP server delivering live crypto news ranked by market impact, topic pages, daily AI digest, and Signals (`https://www.mooncatcherwire.com/mcp`).
 - **[Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server)** `Official` — Natural-language stock, ETF, crypto, and options trading.
   - Install: `uvx alpaca-mcp-server`
 - **[Yahoo Finance MCP Server](https://github.com/AgentX-ai/yahoo-finance-server)** `Community` — Stock quotes, financials, news, options, and historical data.
