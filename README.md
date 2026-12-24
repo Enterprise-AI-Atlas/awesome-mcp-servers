@@ -119,6 +119,8 @@ MCP servers for notes, tasks, calendars, and project management.
 
 MCP servers for messaging, email, and team collaboration.
 
+- **[Autotouch AI MCP Server](https://www.autotouch.ai/docs/api/connect-chatgpt-claude)** `Official` — Hosted remote MCP server for B2B sales research tables, 5-provider verified email/mobile enrichment, multichannel outbound sequences, tasks, and 2-way Attio/HubSpot sync.
+  - Connect: `https://app.autotouch.ai/api/connected-apps/mcp` (Streamable HTTP, OAuth 2.1)
 - **[Slack MCP Server](https://docs.slack.dev/ai/mcp-server)** `Official` — Search messages, send communications, manage canvases, and retrieve user profiles in Slack.
   - Connect: `https://mcp.slack.com/mcp`
 - **[Discord Agent MCP](https://github.com/aj-geddes/discord-agent-mcp)** `Community` — Comprehensive Discord server management with 70+ tools.
