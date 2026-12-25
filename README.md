@@ -126,6 +126,8 @@ MCP servers for messaging, email, and team collaboration.
 - **[Microsoft Teams MCP Server](https://github.com/floriscornel/teams-mcp)** `Community` — Teams and Microsoft Graph API access for chats, channels, messages, and files.
 - **[Telegram MCP Server](https://github.com/dryeab/mcp-telegram)** `Community` — Read, send, search, and manage Telegram messages via MTProto.
   - Install: `uvx mcp-telegram`
+- **[LinkedCamp MCP Server](https://github.com/LinkedCamp/linkedcamp-mcp)** `Official` — Build LinkedIn and email outreach campaigns, manage leads, triage a unified inbox, and pull campaign reports.
+  - Connect: `https://mcp.linkedcamp.com/mcp`
 - **[Twilio MCP Server](https://github.com/twilio/ai)** `Official` — Search Twilio documentation and API specifications.
   - Connect: `https://mcp.twilio.com/docs`
 - **[Email MCP Server](https://github.com/pzanna/email_mcp)** `Community` — Read, send, search, and manage emails via IMAP/SMTP.
