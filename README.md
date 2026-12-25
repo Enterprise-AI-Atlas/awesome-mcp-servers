@@ -145,6 +145,8 @@ MCP servers for payments, banking, trading, and market data.
 - **[CoinGecko MCP Server](https://docs.coingecko.com/docs/ai-agent-hub/mcp-server)** `Official` — Live crypto prices, market data, historical charts, and DeFi/NFT data.
   - Connect: `https://mcp.api.coingecko.com/mcp`
 - **[PayPal MCP Server](https://github.com/paypal/paypal-mcp-server)** `Official` — PayPal API tools for payments, orders, and account operations.
+- **[Baywick Property Market](https://www.baywick.co.uk/developers/mcp/)** `Official` — Read-only recorded house sales for England and Wales, with district comparisons, budget searches and home estimates.
+  - Connect: `https://www.baywick.co.uk/mcp/`
 
 ---
 
