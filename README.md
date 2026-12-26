@@ -145,6 +145,8 @@ MCP servers for payments, banking, trading, and market data.
 - **[CoinGecko MCP Server](https://docs.coingecko.com/docs/ai-agent-hub/mcp-server)** `Official` — Live crypto prices, market data, historical charts, and DeFi/NFT data.
   - Connect: `https://mcp.api.coingecko.com/mcp`
 - **[PayPal MCP Server](https://github.com/paypal/paypal-mcp-server)** `Official` — PayPal API tools for payments, orders, and account operations.
+- **[AI K-Stock Data](https://aikstockdata.com/en/mcp)** `Official` — Korean stock market data for AI: settled T+1 closing prices and market caps for KOSPI, KOSDAQ and KONEX stocks, DART filings with receipt times, and quarterly and provisional earnings over JSON and a remote MCP server with no API key.
+  - Connect: `https://mcp.aikstockdata.com/mcp`
 
 ---
 
