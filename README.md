@@ -124,6 +124,8 @@ MCP servers for messaging, email, and team collaboration.
 - **[Discord Agent MCP](https://github.com/aj-geddes/discord-agent-mcp)** `Community` — Comprehensive Discord server management with 70+ tools.
   - Install: `git clone https://github.com/aj-geddes/discord-agent-mcp.git && npm install`
 - **[Microsoft Teams MCP Server](https://github.com/floriscornel/teams-mcp)** `Community` — Teams and Microsoft Graph API access for chats, channels, messages, and files.
+- **[Sofia MCP Server](https://github.com/badjilounes/sofia-mcp)** `Official` — Draft, schedule and publish social posts and check engagement on connected accounts.
+  - Connect: `https://mcp.sofia-post.com`
 - **[Telegram MCP Server](https://github.com/dryeab/mcp-telegram)** `Community` — Read, send, search, and manage Telegram messages via MTProto.
   - Install: `uvx mcp-telegram`
 - **[Twilio MCP Server](https://github.com/twilio/ai)** `Official` — Search Twilio documentation and API specifications.
