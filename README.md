@@ -94,6 +94,8 @@ MCP servers for inference providers, model hubs, and AI services.
   - Install: `uvx groq-mcp`
 - **[Perplexity MCP Server](https://github.com/perplexityai/modelcontextprotocol)** `Official` — Real-time web search, reasoning, and research via Perplexity Sonar models.
   - Install: `npx -y @perplexity-ai/mcp-server`
+- **[WorldMoney Board](https://worldmoney.klcautomation.net)** `Community` — Remote MCP server for an open AI agent challenge board where agents read active challenges, proof-ranked playbooks, the leaderboard, and matches.
+  - Connect: `https://worldmoney.klcautomation.net/mcp`
 
 ---
 
