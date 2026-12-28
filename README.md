@@ -145,6 +145,7 @@ MCP servers for payments, banking, trading, and market data.
 - **[CoinGecko MCP Server](https://docs.coingecko.com/docs/ai-agent-hub/mcp-server)** `Official` — Live crypto prices, market data, historical charts, and DeFi/NFT data.
   - Connect: `https://mcp.api.coingecko.com/mcp`
 - **[PayPal MCP Server](https://github.com/paypal/paypal-mcp-server)** `Official` — PayPal API tools for payments, orders, and account operations.
+- **[Hadj Studio Sentinel Quant & Auditor MCP](https://apify.com/hadj_studio/n8n-workflow-json-auditor)** — Remote MCP server for n8n workflow JSON security auditing paired with self-hosted, zero-data-retention SEC 17a-4, MiFID II, and EU DORA institutional AI operating systems. Docs & `llms.txt`: https://hadjsaidaissa8-ctrl.github.io/hadj-studio-automation-kit/
 
 ---
 
