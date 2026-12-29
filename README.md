@@ -152,6 +152,8 @@ MCP servers for payments, banking, trading, and market data.
 
 MCP servers for web scraping, browser automation, and search APIs.
 
+- **[Altworthy MCP Server](https://altworthy.com/agents)** `Official` — Find alternatives to Big Tech apps and compare owners, licensing and prices with dated sources.
+  - Install: `claude mcp add --transport http altworthy https://altworthy.com/mcp`
 - **[Puppeteer MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer)** `Official` — Browser automation for dynamic web pages.
 - **[Fetch MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** `Official` — Web content fetching and conversion for efficient LLM usage.
 - **[Brave Search MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search)** `Official` — Web search via the Brave Search API.
