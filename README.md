@@ -145,6 +145,8 @@ MCP servers for payments, banking, trading, and market data.
 - **[CoinGecko MCP Server](https://docs.coingecko.com/docs/ai-agent-hub/mcp-server)** `Official` — Live crypto prices, market data, historical charts, and DeFi/NFT data.
   - Connect: `https://mcp.api.coingecko.com/mcp`
 - **[PayPal MCP Server](https://github.com/paypal/paypal-mcp-server)** `Official` — PayPal API tools for payments, orders, and account operations.
+- **[Octobooks](https://octobooks.ai/docs/connector.html)** `Official` — Hosted double-entry accounting ledger for UK, German and Austrian small companies: read the books, propose bookings for approval and upload receipts over OAuth 2.1.
+  - Connect: `https://mcp.octobooks.ai/octobooks/mcp`
 
 ---
 
