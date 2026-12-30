@@ -95,6 +95,9 @@ MCP servers for inference providers, model hubs, and AI services.
 - **[Perplexity MCP Server](https://github.com/perplexityai/modelcontextprotocol)** `Official` — Real-time web search, reasoning, and research via Perplexity Sonar models.
   - Install: `npx -y @perplexity-ai/mcp-server`
 
+- **[SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp)** `Official` — Discover models, prices and docs for a privacy-focused AI router without registration, including uncensored models and abliterated routes.
+  - Install: `npx -y sealedin-mcp@0.2.0`
+
 ---
 
 ## Productivity
