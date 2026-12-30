@@ -99,7 +99,7 @@ MCP servers for inference providers, model hubs, and AI services.
 
 ## Productivity
 
-MCP servers for notes, tasks, calendars, and project management.
+MCP servers for notes, tasks, calendars, project management, and CRM workflows.
 
 - **[Notion MCP Server](https://github.com/makenotion/notion-mcp-server)** `Official` — Read and write Notion pages, databases, and blocks.
   - Install: `npx -y @notionhq/notion-mcp-server`
@@ -112,6 +112,8 @@ MCP servers for notes, tasks, calendars, and project management.
 - **[Asana MCP Server](https://developers.asana.com/docs/using-asanas-mcp-server)** `Official` — Read and write Asana tasks and projects through a remote MCP server.
   - Connect: `https://mcp.asana.com/v2/mcp`
 - **[Google Calendar MCP Server](https://github.com/nspady/google-calendar-mcp)** `Community` — Create, update, search, and check availability across multiple Google Calendars.
+- **[Lead Scorer MCP Server](https://github.com/nymphar-ai/lead-scorer-plugin)** `Official` — Connect an AI agent via OAuth to monitor posts and comments, schedule approved LinkedIn content, qualify leads, and track sales opportunities through close.
+  - Connect: `https://mcp.lead-scorer.com/mcp`
 
 ---
 
