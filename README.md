@@ -112,6 +112,8 @@ MCP servers for notes, tasks, calendars, and project management.
 - **[Asana MCP Server](https://developers.asana.com/docs/using-asanas-mcp-server)** `Official` — Read and write Asana tasks and projects through a remote MCP server.
   - Connect: `https://mcp.asana.com/v2/mcp`
 - **[Google Calendar MCP Server](https://github.com/nspady/google-calendar-mcp)** `Community` — Create, update, search, and check availability across multiple Google Calendars.
+- **[Eventtia MCP Server](https://www.eventtia.com/mcp-server/)** `Official` — Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia through a remote MCP server with OAuth 2.1.
+  - Connect: `https://connect-mcp.eventtia.com/mcp`
 
 ---
 
