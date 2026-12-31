@@ -194,6 +194,8 @@ MCP servers for vector stores, knowledge graphs, long-term memory, and knowledge
   - Install: `uvx mcp-server-qdrant`
 - **[Mem0 MCP Server](https://docs.mem0.ai/platform/mem0-mcp)** `Official` — Cloud-hosted long-term memory with add, search, update, and delete tools.
   - Connect: `https://mcp.mem0.ai/mcp`
+- **[Linnex MCP Server](https://linnex.io/documentation/en/mcp/)** `Official` — Search workspace documents with RAG and retrieve related decisions from project memory.
+  - Connect: `https://linnex.io/mcp`
 - **[Zotero MCP Server](https://github.com/cookjohn/zotero-mcp)** `Community` — Access and manage a Zotero research library, including full-text PDFs and citations.
 - **[Atlassian Rovo MCP Server](https://github.com/atlassian/atlassian-mcp-server)** `Official` — Search and act on Confluence and Jira data through a remote MCP server.
   - Connect: `https://mcp.atlassian.com/v1/mcp`
