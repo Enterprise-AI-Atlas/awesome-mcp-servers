@@ -164,6 +164,7 @@ MCP servers for web scraping, browser automation, and search APIs.
   - Connect: `https://xquik.com/mcp`
 
 ---
+- **[Jobs API](https://github.com/thejobsapi/mcp-server)** `Official` - Search job postings by title and location and retrieve individual job details with an account key.
 
 ## File Systems
 
