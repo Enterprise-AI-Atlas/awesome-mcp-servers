@@ -79,6 +79,7 @@ MCP servers for version control, infrastructure, observability, and container wo
   - Install: `go install github.com/hashicorp/terraform-mcp-server/cmd/terraform-mcp-server@latest`
 - **[Sentry MCP Server](https://github.com/getsentry/sentry-mcp)** `Official` — Debug issues and interact with Sentry from coding agents.
   - Install: `npx @sentry/mcp-server`
+- **[AgentFirmware](https://github.com/SweetKenneth/agentfirmware-mcp)** `Community` — One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run.
 
 ---
 
