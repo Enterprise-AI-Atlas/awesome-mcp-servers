@@ -145,6 +145,8 @@ MCP servers for payments, banking, trading, and market data.
 - **[CoinGecko MCP Server](https://docs.coingecko.com/docs/ai-agent-hub/mcp-server)** `Official` — Live crypto prices, market data, historical charts, and DeFi/NFT data.
   - Connect: `https://mcp.api.coingecko.com/mcp`
 - **[PayPal MCP Server](https://github.com/paypal/paypal-mcp-server)** `Official` — PayPal API tools for payments, orders, and account operations.
+- **[obop MCP Server](https://github.com/SpaceCorps/obop/blob/main/src/web/apps/site/content/en/docs/agents/mcp.md)** `Official` — Review draft invoices linked to sales orders and request human approval to post them.
+  - Connect: `https://YOUR-INSTANCE/mcp`
 
 ---
 
